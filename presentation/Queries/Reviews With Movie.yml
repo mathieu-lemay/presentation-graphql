@@ -1,0 +1,47 @@
+info:
+  name: Reviews With Movie
+  type: graphql
+  seq: 12
+
+graphql:
+  method: POST
+  url: "{{baseUrl}}/graphql"
+  body:
+    query: |
+      query {
+        reviews {
+          totalCount
+          pageInfo {
+            hasPreviousPage
+            hasNextPage
+            startCursor
+            endCursor
+          }
+          edges {
+            cursor
+            node {
+              id
+              movieId
+              author
+              rating
+              review
+              timestamp
+              # movie {
+              #   id
+              #   title
+              #   synopsis
+              #   releaseDate
+              #   director
+              # }
+            }
+          }
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

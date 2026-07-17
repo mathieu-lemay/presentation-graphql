@@ -1,0 +1,42 @@
+info:
+  name: Mutation - Barbenheimer
+  type: graphql
+  seq: 7
+
+graphql:
+  method: POST
+  url: "{{baseUrl}}/graphql"
+  body:
+    query: |
+      mutation {
+        barbie: createMovie(
+          input: {
+            title: "Barbie"
+            director: "Greta Gerwig"
+            releaseDate: "2023-07-21T00:00:00Z"
+            rating: PG13
+          }
+        ) {
+          id
+          title
+        }
+        oppenheimer: createMovie(
+          input: {
+            title: "Oppenheimer"
+            director: "Christopher Nolan"
+            releaseDate: "2023-07-21T00:00:00Z"
+            rating: R
+          }
+        ) {
+          id
+          title
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

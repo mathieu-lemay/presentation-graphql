@@ -1,0 +1,2 @@
+graphql.gen: ## Regenerate GraphQL models and resolvers from the *.gql files
+	go tool gqlgen generate

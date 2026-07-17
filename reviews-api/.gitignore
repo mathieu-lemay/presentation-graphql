@@ -1,0 +1,14 @@
+# Test Coverage
+.coverage
+junit-report.xml
+
+# IDE Settings
+.idea
+.vscode
+
+# Env files
+.env
+.env.*
+
+# macOS Generated Files
+.DS_Store

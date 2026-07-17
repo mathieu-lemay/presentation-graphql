@@ -1,0 +1,28 @@
+supergraph:
+  listen: 0.0.0.0:4000
+  introspection: true
+  path: /graphql
+
+sandbox:
+  enabled: true
+
+homepage:
+  enabled: false
+
+cors:
+  origins:
+    - http://localhost:4000
+    - https://studio.apollographql.com
+  allow_credentials: true
+
+include_subgraph_errors:
+  all: true
+
+telemetry:
+  exporters:
+    tracing:
+      propagation:
+        trace_context: true
+      experimental_response_trace_id:
+        enabled: true # default: false
+        header_name: "X-Trace-Id" # default: "apollo-trace-id"

@@ -1,0 +1,51 @@
+info:
+  name: Query - Multiple Resolvers
+  type: graphql
+  seq: 5
+
+graphql:
+  method: POST
+  url: "{{baseUrl}}/graphql"
+  body:
+    query: |
+      query {
+        movie(id: "a45084cd-8939-4d63-9aad-e7b5758388df") {
+          id
+          title
+          synopsis
+        }
+        pgMovies: movies(filter: {rating: PG}) {
+          totalCount
+          edges {
+            node {
+              id
+              title
+              synopsis
+              releaseDate
+              director
+              rating
+            }
+          }
+        }
+        rMovies: movies(filter: {rating: R}) {
+          totalCount
+          edges {
+            node {
+              id
+              title
+              synopsis
+              releaseDate
+              director
+              rating
+            }
+          }
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

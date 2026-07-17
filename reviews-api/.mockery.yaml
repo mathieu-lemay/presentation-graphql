@@ -1,0 +1,20 @@
+template: testify
+packages:
+  github.com/mathieu-lemay/graphql-presentation/reviews-api/internal:
+    config:
+      all: true
+      recursive: true
+
+      dir: 'internal/testing/mocks/{{trimPrefix "internal" .InterfaceDirRelative}}'
+      filename: "{{.InterfaceName}}.gen.go"
+      pkgname: "{{.SrcPackageName}}"
+      structname: Mock{{.InterfaceName}}
+  github.com/mathieu-lemay/graphql-presentation/reviews-api/pkg:
+    config:
+      all: true
+      recursive: true
+
+      dir: 'pkg/testing/mocks/{{trimPrefix "pkg" .InterfaceDirRelative}}'
+      filename: "{{.InterfaceName}}.gen.go"
+      pkgname: "{{.SrcPackageName}}"
+      structname: Mock{{.InterfaceName}}

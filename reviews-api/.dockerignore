@@ -1,0 +1,5 @@
+**/*_test.go
+**/testing
+
+# Specific to this repo for now. Should be moved to the template
+/internal/cmd/tests

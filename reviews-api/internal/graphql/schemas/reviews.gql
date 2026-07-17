@@ -1,0 +1,62 @@
+schema {
+  query: ReviewsQuery
+}
+
+type ReviewsQuery {
+  review(id: UUID!): Review
+  reviews(
+    filter: ReviewsFilter
+    first: Int
+    last: Int
+    after: String
+    before: String
+  ): ReviewConnection
+}
+
+input ReviewsFilter {
+  author: String
+  rating: RatingFilter
+  review: String
+  timestamp: TimestampFilter
+}
+
+input RatingFilter {
+  min: Uint
+  max: Uint
+}
+
+input TimestampFilter {
+  from: Time
+  to: Time
+}
+
+type Review {
+  id: UUID!
+  movieId: UUID!
+  author: String!
+  rating: Uint!
+  review: String!
+  timestamp: Time!
+}
+
+type ReviewConnection {
+  edges: [ReviewEdge!]!
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+type ReviewEdge {
+  cursor: String!
+  node: Review!
+}
+
+type PageInfo {
+  startCursor: String
+  endCursor: String
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+}
+
+scalar Time
+scalar UUID
+scalar Uint

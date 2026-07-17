@@ -1,0 +1,77 @@
+info:
+  name: Help, I'm stuck in recursion
+  type: graphql
+  seq: 14
+
+graphql:
+  method: POST
+  url: "{{baseUrl}}/graphql"
+  body:
+    query: |
+      query {
+        reviews(first: 1) {
+          edges {
+            node {
+              id
+              movieId
+              author
+              rating
+              review
+              timestamp
+              movie {
+                id
+                title
+                synopsis
+                releaseDate
+                director
+                reviews(first: 1) {
+                  edges {
+                    node {
+                      id
+                      movieId
+                      author
+                      rating
+                      review
+                      timestamp
+                      movie {
+                        id
+                        title
+                        synopsis
+                        releaseDate
+                        director
+                        reviews(first: 1) {
+                          edges {
+                            node {
+                              id
+                              movieId
+                              author
+                              rating
+                              review
+                              timestamp
+                              movie {
+                                id
+                                title
+                                synopsis
+                                releaseDate
+                                director
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

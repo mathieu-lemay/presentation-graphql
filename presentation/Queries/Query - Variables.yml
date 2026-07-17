@@ -1,0 +1,30 @@
+info:
+  name: Query - Variables
+  type: graphql
+  seq: 10
+
+graphql:
+  method: POST
+  url: "{{baseUrl}}/graphql"
+  body:
+    query: |
+      query GetMovie($id: UUID!, $unused: String!) {
+        movie(id: $id) {
+          id
+          title
+          synopsis
+        }
+      }
+    variables: |-
+      {
+        "id": "a45084cd-8939-4d63-9aad-e7b5758388df",
+        "unused": "foo"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
