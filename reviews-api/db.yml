@@ -1,0 +1,1022 @@
+# Ratings are stored in tenths so they fit the `Rating uint` field:
+# a value of 0-100 maps to a 0.0-10.0 score in increments of 0.1 (e.g. 95 == 9.5).
+reviews:
+  # The Shawshank Redemption
+  - id: "1a1ec375-5b5a-4a61-bfd2-f7678f5db3ce"
+    movie_id: "31de8716-87ca-4acc-a89b-39112c1b6fa8"
+    author: "Marguerite Lavallée"
+    rating: 98
+    review: "I have rewatched this every winter for a decade and the ending still lands. Freeman's narration does more character work than most films manage in two hours."
+    timestamp: "2016-01-14T20:41:03Z"
+
+  - id: "82366af7-cfdd-41ed-aa72-0a3c0a53be00"
+    movie_id: "31de8716-87ca-4acc-a89b-39112c1b6fa8"
+    author: "quietprojector"
+    rating: 91
+    review: "The pacing in the middle act sags a little, but the payoff earns every minute of it. A film about patience that demands some in return."
+    timestamp: "2018-06-02T11:15:47Z"
+
+  - id: "eea09ebe-2660-406e-a48f-ae0c10758176"
+    movie_id: "31de8716-87ca-4acc-a89b-39112c1b6fa8"
+    author: "Dev Ramachandran"
+    rating: 100
+    review: "Perfect. I will not be taking questions."
+    timestamp: "2019-11-23T03:09:12Z"
+
+  - id: "80f25e41-7f3e-4f9f-8ca4-6e11cba961f3"
+    movie_id: "31de8716-87ca-4acc-a89b-39112c1b6fa8"
+    author: "H. Okonkwo"
+    rating: 84
+    review: "Beautifully shot and wonderfully acted, though it is a touch more sentimental than its reputation as a hard prison drama suggests."
+    timestamp: "2021-03-30T17:52:38Z"
+
+  - id: "764a7bfb-30f5-4769-a1b4-65ce3c21d733"
+    movie_id: "31de8716-87ca-4acc-a89b-39112c1b6fa8"
+    author: "reelthoughts_88"
+    rating: 95
+    review: "Watched it with my father, who never talks about movies. He talked about this one for an hour."
+    timestamp: "2023-08-11T22:04:56Z"
+
+  # The Godfather
+  - id: "ce41823f-64db-460a-af58-52e79acb52d4"
+    movie_id: "ba34ec59-1b61-4da8-b34e-27855bef0482"
+    author: "Salvatore Bianchi"
+    rating: 97
+    review: "Every frame is composed like a portrait and every conversation is a negotiation. The wedding sequence alone is a masterclass in introducing a dozen characters without a word of exposition."
+    timestamp: "2015-09-19T14:28:01Z"
+
+  - id: "4da0c9f1-22e7-4728-9296-01272c30b26c"
+    movie_id: "ba34ec59-1b61-4da8-b34e-27855bef0482"
+    author: "Priya Anand"
+    rating: 89
+    review: "Slower than I expected going in, but the restraint is the point. Michael's turn is one of the great quiet transformations."
+    timestamp: "2017-12-07T09:33:44Z"
+
+  - id: "7aedd0cc-0842-4560-88c1-b20468f0565c"
+    movie_id: "ba34ec59-1b61-4da8-b34e-27855bef0482"
+    author: "grainandgrit"
+    rating: 93
+    review: "The lighting is so dark on the transfer I streamed that I lost half the interiors. Still magnificent. Find a good print."
+    timestamp: "2020-05-16T19:47:29Z"
+
+  - id: "79e54d60-8bf3-4d0c-a583-ef84afa5ec23"
+    movie_id: "ba34ec59-1b61-4da8-b34e-27855bef0482"
+    author: "T. Vasquez"
+    rating: 72
+    review: "I respect it more than I enjoy it. Undeniably well made, but I have never connected with it the way everyone insists I should."
+    timestamp: "2022-10-02T13:11:18Z"
+
+  # The Dark Knight
+  - id: "27ac3a9c-8a92-4815-95c0-5bfb60bc3b25"
+    movie_id: "42a9dba5-db48-41ea-93be-8b71ee379a1b"
+    author: "Callum Reyes"
+    rating: 96
+    review: "Ledger rewrote what a comic book villain could be. The interrogation scene is still the best five minutes in the genre."
+    timestamp: "2014-07-18T21:59:07Z"
+
+  - id: "56b611fc-4be5-4d9e-9631-03a5b07ffb38"
+    movie_id: "42a9dba5-db48-41ea-93be-8b71ee379a1b"
+    author: "imax_or_nothing"
+    rating: 100
+    review: "Saw the 70mm re-release. The opening heist on a real screen is worth the ticket by itself."
+    timestamp: "2018-08-24T02:22:35Z"
+
+  - id: "67b295fd-94c7-4b35-af10-aac91c598081"
+    movie_id: "42a9dba5-db48-41ea-93be-8b71ee379a1b"
+    author: "Noémie Tremblay"
+    rating: 81
+    review: "The Two-Face subplot is crammed into the last half hour and suffers for it. Everything before that is close to flawless."
+    timestamp: "2019-02-11T16:40:52Z"
+
+  - id: "71cb9bda-9026-4e8d-bea8-b6d80d693d90"
+    movie_id: "42a9dba5-db48-41ea-93be-8b71ee379a1b"
+    author: "Aaron Whitfield"
+    rating: 88
+    review: "The sound mix buries some of the dialogue under the score, which is a strange choice for a film this talky. Great anyway."
+    timestamp: "2021-06-19T10:07:14Z"
+
+  - id: "b548481a-d725-4c4c-ab3f-243be2a8d925"
+    movie_id: "42a9dba5-db48-41ea-93be-8b71ee379a1b"
+    author: "gothamnightowl"
+    rating: 94
+    review: "Holds up as a crime epic that happens to have a man in a cape in it. The ferry sequence is better than I remembered."
+    timestamp: "2024-01-27T23:15:41Z"
+
+  # Schindler's List
+  - id: "068abd1e-9581-4cf2-ae92-eee4d6606b2f"
+    movie_id: "5c8d925b-ea2c-4793-b2f9-65d408a26952"
+    author: "Ruth Feldman"
+    rating: 99
+    review: "I could not speak for an hour afterward. The restraint of the black and white photography is what makes the horror survivable."
+    timestamp: "2016-04-27T18:36:22Z"
+
+  - id: "dc7fd4ec-628d-473a-9064-7b9e49f60190"
+    movie_id: "5c8d925b-ea2c-4793-b2f9-65d408a26952"
+    author: "Marek Zieliński"
+    rating: 92
+    review: "Essential viewing, though the final graveside scene tips into a register the rest of the film had earned the right to avoid."
+    timestamp: "2019-09-08T08:19:55Z"
+
+  - id: "95e4b84d-f9d1-4605-b522-fcd54971d5d9"
+    movie_id: "5c8d925b-ea2c-4793-b2f9-65d408a26952"
+    author: "archivist_jl"
+    rating: 90
+    review: "Kingsley is the anchor of the whole thing and it took me three viewings to notice how much he carries."
+    timestamp: "2022-02-14T12:48:09Z"
+
+  # Pulp Fiction
+  - id: "b23b41a5-1566-419c-a6af-5702cc646d0e"
+    movie_id: "3f5266bf-5622-4dbb-914a-4dba76d6e98d"
+    author: "Deshawn Porter"
+    rating: 94
+    review: "The dialogue is the plot. Twenty-five years of imitators and none of them figured out that the digressions have to be about something."
+    timestamp: "2015-11-02T22:31:16Z"
+
+  - id: "5e7fe48b-6654-4c32-ac4d-06ffc4b638d9"
+    movie_id: "3f5266bf-5622-4dbb-914a-4dba76d6e98d"
+    author: "vinylandvhs"
+    rating: 87
+    review: "The Bruce Willis chapter is the weakest of the three and I will die on this hill. Everything else is electric."
+    timestamp: "2017-05-21T15:04:47Z"
+
+  - id: "de1f1ce5-5ae5-444a-a4f1-43498223e6ce"
+    movie_id: "3f5266bf-5622-4dbb-914a-4dba76d6e98d"
+    author: "Isabelle Fournier"
+    rating: 76
+    review: "Clever, stylish, and about forty minutes too pleased with itself. I enjoyed it and I doubt I will revisit it."
+    timestamp: "2020-08-30T20:12:33Z"
+
+  - id: "72182a9d-09aa-4e99-8749-bc5b3de5ebd6"
+    movie_id: "3f5266bf-5622-4dbb-914a-4dba76d6e98d"
+    author: "Terrence Mbeki"
+    rating: 91
+    review: "The non-linear structure isn't a gimmick, it's a moral device. Ending on Jules changes what the whole film is about."
+    timestamp: "2023-03-05T07:58:20Z"
+
+  # Forrest Gump
+  - id: "8febaf98-fa7c-44e0-a01b-c46196fce9c7"
+    movie_id: "8a3d93df-f6b5-4001-9ef8-770eca41960f"
+    author: "Bethany Cole"
+    rating: 85
+    review: "Hanks is impossible to dislike and the film knows it. Sweeter than it is smart, but it earns its tears honestly."
+    timestamp: "2016-07-06T13:25:49Z"
+
+  - id: "ddb61e2c-3ffb-4738-8318-4b245ed5aca2"
+    movie_id: "8a3d93df-f6b5-4001-9ef8-770eca41960f"
+    author: "contrarianframe"
+    rating: 54
+    review: "A gorgeously made film with a politics I find genuinely troubling. Jenny deserved a character instead of a cautionary tale."
+    timestamp: "2018-10-13T11:41:02Z"
+
+  - id: "e949d1ab-1543-499a-940b-c8c6777e9e95"
+    movie_id: "8a3d93df-f6b5-4001-9ef8-770eca41960f"
+    author: "Gustavo Ilhéus"
+    rating: 78
+    review: "The Vietnam section is stronger than the rest and I wish the film had trusted that tone more often."
+    timestamp: "2021-12-24T17:33:38Z"
+
+  # Inception
+  - id: "9a704ec5-5846-4f5b-bc84-058cddc41ec0"
+    movie_id: "d99a0d92-5943-436c-a6a3-464501620e26"
+    author: "Lena Hoffmann"
+    rating: 93
+    review: "A heist movie with the rules read aloud and it still manages to surprise. The hallway fight is practical effects doing what CGI cannot."
+    timestamp: "2015-02-18T19:22:11Z"
+
+  - id: "657944be-5d67-4490-a2e8-53ef3d4c424f"
+    movie_id: "d99a0d92-5943-436c-a6a3-464501620e26"
+    author: "spinning_top"
+    rating: 100
+    review: "Four viewings and I finally stopped trying to solve it and just watched it. Better that way."
+    timestamp: "2017-07-16T01:47:29Z"
+
+  - id: "55713050-6ca4-475d-9af5-f90db4eaf5fe"
+    movie_id: "d99a0d92-5943-436c-a6a3-464501620e26"
+    author: "Omar Haddad"
+    rating: 69
+    review: "All architecture, no interior. The emotional core with Mal is asserted rather than felt, and the exposition never stops."
+    timestamp: "2019-04-09T14:56:03Z"
+
+  - id: "3bc51c2a-4104-436e-ab60-11848d69961f"
+    movie_id: "d99a0d92-5943-436c-a6a3-464501620e26"
+    author: "Faith Odunsi"
+    rating: 88
+    review: "Zimmer's score is doing at least a third of the heavy lifting and I mean that as a compliment to everyone involved."
+    timestamp: "2022-06-11T09:14:45Z"
+
+  - id: "ac123b25-ed75-4474-b551-331dfc5637a0"
+    movie_id: "d99a0d92-5943-436c-a6a3-464501620e26"
+    author: "layer_four"
+    rating: 82
+    review: "The third act cross-cutting is genuinely thrilling even when the geography stops making sense. Ambitious in the best way."
+    timestamp: "2024-04-02T21:39:57Z"
+
+  # The Matrix
+  - id: "35615784-ffe7-4a17-a421-fdcd41bc0f72"
+    movie_id: "d3b148bf-8955-40c3-84e2-7c23a07982da"
+    author: "Kiran Joshi"
+    rating: 95
+    review: "Still the cleanest marriage of ideas and action in blockbuster cinema. The green tint dates it and somehow that helps."
+    timestamp: "2016-03-31T16:08:24Z"
+
+  - id: "63f29ab4-8e3c-48e9-a103-569e190f6ac1"
+    movie_id: "d3b148bf-8955-40c3-84e2-7c23a07982da"
+    author: "redpill_reviews"
+    rating: 97
+    review: "The world-building is so economical. Twenty minutes in you understand an entire cosmology and nobody sat you down to explain it."
+    timestamp: "2018-01-25T23:52:17Z"
+
+  - id: "854159a5-c7f1-459b-b565-18bb115648e0"
+    movie_id: "d3b148bf-8955-40c3-84e2-7c23a07982da"
+    author: "Simone Delacroix"
+    rating: 86
+    review: "Watched it again as an adult and the trans allegory is not subtext, it is text. A richer film than the action beats suggest."
+    timestamp: "2021-09-14T10:26:41Z"
+
+  - id: "9943e389-182a-4bf5-9e4d-166970888732"
+    movie_id: "d3b148bf-8955-40c3-84e2-7c23a07982da"
+    author: "Brandon Kealoha"
+    rating: 74
+    review: "The philosophy is undergraduate and the fight choreography is immortal. I know which one I came back for."
+    timestamp: "2023-05-19T18:03:35Z"
+
+  # Goodfellas
+  - id: "6fd13022-8dc5-4d5f-8480-be17fc68525a"
+    movie_id: "78996ae7-e186-4109-ab62-32459569d1f3"
+    author: "Angela Rizzo"
+    rating: 96
+    review: "The Copacabana tracking shot gets all the attention but the paranoid last act is where the film actually lives. Relentless."
+    timestamp: "2015-06-23T20:44:52Z"
+
+  - id: "5f5702b0-5956-4728-ba17-b65ab8d432bd"
+    movie_id: "78996ae7-e186-4109-ab62-32459569d1f3"
+    author: "Wesley Grantham"
+    rating: 90
+    review: "Pesci is terrifying because he is funny first. Nobody has matched that trick since."
+    timestamp: "2019-01-30T12:17:08Z"
+
+  - id: "937ae220-f587-4958-8aa8-476c74b52b88"
+    movie_id: "78996ae7-e186-4109-ab62-32459569d1f3"
+    author: "sundaygravy"
+    rating: 92
+    review: "Narration this heavy should not work and here it is, propulsive as a drum solo."
+    timestamp: "2022-11-08T15:31:26Z"
+
+  # Fight Club
+  - id: "75d835a5-893f-4992-917a-28415948e7a9"
+    movie_id: "ed0fb61c-60fb-4bfa-9422-ae6febb78020"
+    author: "Julien Marchand"
+    rating: 89
+    review: "Fincher shoots consumer despair like a horror film. The satire is sharper than the fanbase gives it credit for."
+    timestamp: "2016-10-15T22:09:33Z"
+
+  - id: "0324948d-86ac-4898-bf3e-f47ce6bd5f7c"
+    movie_id: "ed0fb61c-60fb-4bfa-9422-ae6febb78020"
+    author: "soapmaker99"
+    rating: 100
+    review: "First rule broken, sorry. The needle drop over the closing shot is one of the great endings."
+    timestamp: "2017-11-04T03:38:19Z"
+
+  - id: "c14614ba-8404-44af-870d-b3a1baa90740"
+    movie_id: "ed0fb61c-60fb-4bfa-9422-ae6febb78020"
+    author: "Charlotte Nkemdirim"
+    rating: 61
+    review: "A film that critiques the thing it makes look extremely cool, and I am not convinced it knows which side won."
+    timestamp: "2020-02-27T13:52:47Z"
+
+  - id: "b6b5088e-96fe-46dd-ac5b-70d95da52f81"
+    movie_id: "ed0fb61c-60fb-4bfa-9422-ae6febb78020"
+    author: "Victor Almazán"
+    rating: 83
+    review: "The production design is filthy and gorgeous. Bonham Carter is the only person in it having any fun."
+    timestamp: "2023-09-21T19:26:04Z"
+
+  # The Silence of the Lambs
+  - id: "4e03b9d1-fc8f-4361-bafc-843a0e582ac3"
+    movie_id: "033cb20e-a5d9-4db0-aeac-1589a44587a3"
+    author: "Miriam Vogel"
+    rating: 94
+    review: "Foster's performance is the whole film. Every man in the frame looks at her a beat too long and Demme makes you feel each one."
+    timestamp: "2017-02-14T21:11:55Z"
+
+  - id: "f584e5bf-3c63-4430-9f90-ba636972af23"
+    movie_id: "033cb20e-a5d9-4db0-aeac-1589a44587a3"
+    author: "nightvision_kb"
+    rating: 87
+    review: "Hopkins is in it for barely twenty minutes and dominates two hours. The basement sequence still had me holding my breath."
+    timestamp: "2021-10-31T23:47:31Z"
+
+  # Interstellar
+  - id: "954bc51e-d081-452d-afd9-6284326ae6eb"
+    movie_id: "dd09b107-dd01-4e2d-aa91-c47d884ae3e7"
+    author: "Aditi Krishnan"
+    rating: 91
+    review: "The docking scene made me cry, which is an odd thing to say about orbital mechanics. Ambitious to a fault and I love it for that."
+    timestamp: "2016-11-07T18:22:40Z"
+
+  - id: "907d3d8b-6857-47d2-936e-55ddc2cd46e0"
+    movie_id: "dd09b107-dd01-4e2d-aa91-c47d884ae3e7"
+    author: "eventhorizon_rj"
+    rating: 78
+    review: "The first two acts are extraordinary and then the tesseract asks me to accept love as a physical force. Half a great film."
+    timestamp: "2018-03-12T09:56:13Z"
+
+  - id: "1d9404ae-263b-4667-8635-06a934a87a84"
+    movie_id: "dd09b107-dd01-4e2d-aa91-c47d884ae3e7"
+    author: "Gordon Achebe"
+    rating: 95
+    review: "Miller's planet is the most tense twenty minutes Nolan has ever directed. The organ in that score is unreal."
+    timestamp: "2020-01-19T14:34:27Z"
+
+  - id: "9d5ff9b9-ae0a-4d91-962a-41fa4b2ebdda"
+    movie_id: "dd09b107-dd01-4e2d-aa91-c47d884ae3e7"
+    author: "Rosalind Bek"
+    rating: 66
+    review: "Gorgeous, overlong, and hampered by dialogue that keeps explaining the themes to me. I wanted to love it more than I did."
+    timestamp: "2022-07-25T11:48:59Z"
+
+  - id: "6c75db94-b872-4357-b1ca-b530ef78bf36"
+    movie_id: "dd09b107-dd01-4e2d-aa91-c47d884ae3e7"
+    author: "cornfield_dad"
+    rating: 88
+    review: "Watched with my daughter and the video message scene wrecked us both. Whatever its flaws, it hits where it counts."
+    timestamp: "2024-02-29T20:15:36Z"
+
+  # The Lord of the Rings: The Return of the King
+  - id: "73e292a3-37f8-4504-abc6-3371aa14b9d1"
+    movie_id: "5dfe7c1f-c1ba-4720-a91a-18da9c29dcac"
+    author: "Fionnuala Byrne"
+    rating: 97
+    review: "The lighting of the beacons still gives me chills. An impossible production that somehow landed the dismount."
+    timestamp: "2015-12-17T19:41:22Z"
+
+  - id: "f88063d3-2a24-4259-8e69-ffec80c3befe"
+    movie_id: "5dfe7c1f-c1ba-4720-a91a-18da9c29dcac"
+    author: "onering_marcus"
+    rating: 100
+    review: "Four endings and I would happily take six. Sean Astin does the best work in the trilogy and nobody talks about it enough."
+    timestamp: "2017-08-09T02:28:44Z"
+
+  - id: "0f7b5976-08cf-4337-a31f-8b03443bcd59"
+    movie_id: "5dfe7c1f-c1ba-4720-a91a-18da9c29dcac"
+    author: "Yuki Tanabe"
+    rating: 84
+    review: "The Pelennor Fields battle is staggering, though the film keeps cutting away from Frodo just as his story gets interesting."
+    timestamp: "2020-06-05T16:07:18Z"
+
+  - id: "61f47852-c940-4616-8a6e-67f277b110b7"
+    movie_id: "5dfe7c1f-c1ba-4720-a91a-18da9c29dcac"
+    author: "Desmond Uche"
+    rating: 92
+    review: "The extended cut is the only version worth watching and it is four hours I will keep spending every couple of years."
+    timestamp: "2023-12-25T22:53:07Z"
+
+  # Star Wars: A New Hope
+  - id: "85f312c1-c726-44f6-bacd-656b94c7e5b5"
+    movie_id: "a45084cd-8939-4d63-9aad-e7b5758388df"
+    author: "Hal Bergstrom"
+    rating: 93
+    review: "The used-future production design changed everything. It looks lived in because everything on screen is scuffed."
+    timestamp: "2016-05-25T15:19:38Z"
+
+  - id: "f895d425-ac08-4bdc-91a1-757167985b3f"
+    movie_id: "a45084cd-8939-4d63-9aad-e7b5758388df"
+    author: "moisture_farmer"
+    rating: 90
+    review: "Simple story told with total conviction. The trench run edits like a documentary and that is why it works."
+    timestamp: "2019-06-14T20:36:51Z"
+
+  - id: "54da86de-3b73-4fb8-b826-8dd47b05ba32"
+    movie_id: "a45084cd-8939-4d63-9aad-e7b5758388df"
+    author: "Camille Rousseau"
+    rating: 71
+    review: "Charming and slight. It is a serial adventure that got mistaken for scripture, and it plays better when you remember that."
+    timestamp: "2022-04-21T12:02:15Z"
+
+  # Saving Private Ryan
+  - id: "e42cdc3b-4371-4520-aa15-c61b1e84da35"
+    movie_id: "c0a1a301-c6cd-4df4-9c68-ab2b8f94ee58"
+    author: "Walter Krizan"
+    rating: 92
+    review: "The Omaha Beach opening is the most honest twenty minutes of war ever filmed. The rest is a good film attached to a great one."
+    timestamp: "2018-07-24T17:44:29Z"
+
+  - id: "8dfc2401-ebad-40e3-a3ea-ff0eda71eabd"
+    movie_id: "c0a1a301-c6cd-4df4-9c68-ab2b8f94ee58"
+    author: "Adaeze Nwosu"
+    rating: 79
+    review: "Technically overwhelming, thematically a bit tidy. The framing device undercuts the ambiguity the middle section builds."
+    timestamp: "2021-11-11T10:58:03Z"
+
+  # The Green Mile
+  - id: "30cd3092-94a7-45f7-b51e-c572ca0a0678"
+    movie_id: "30a91d5e-7768-4f7e-a96b-0c7f3e2340fe"
+    author: "Loretta Simms"
+    rating: 88
+    review: "Duncan is extraordinary and the film is far too long. Both things are true and I still recommend it."
+    timestamp: "2017-12-10T21:33:47Z"
+
+  - id: "d9c50dbd-c339-45e6-b3b8-2b34322cf2ff"
+    movie_id: "30a91d5e-7768-4f7e-a96b-0c7f3e2340fe"
+    author: "mile_marker"
+    rating: 74
+    review: "The execution scene is genuinely hard to sit through. Elsewhere it leans on magic to avoid saying anything sharp about the death penalty."
+    timestamp: "2020-09-18T13:21:19Z"
+
+  - id: "59347530-e246-44bf-911a-a99a9e21ca03"
+    movie_id: "30a91d5e-7768-4f7e-a96b-0c7f3e2340fe"
+    author: "Ezra Lindqvist"
+    rating: 81
+    review: "Darabont does patient, humane prison drama better than anyone. Three hours went faster than I expected."
+    timestamp: "2023-02-06T18:47:52Z"
+
+  # Se7en
+  - id: "78aede2d-3225-4c2e-b157-6cf90d0d4757"
+    movie_id: "b6f9646e-2a19-4b67-8027-d0c19dc1d21b"
+    author: "Nadia Farouk"
+    rating: 95
+    review: "The rain never stops and neither does the dread. That ending would not get made today and cinema is worse for it."
+    timestamp: "2018-09-22T23:16:34Z"
+
+  - id: "e887afe0-fc0f-4616-a7ce-23ccfa0c2717"
+    movie_id: "b6f9646e-2a19-4b67-8027-d0c19dc1d21b"
+    author: "sloth_case"
+    rating: 89
+    review: "Freeman and Pitt are perfectly mismatched. The library sequence with the score over it is my favourite scene in any thriller."
+    timestamp: "2022-01-15T20:29:11Z"
+
+  # Gladiator
+  - id: "ce1efa94-6693-47f3-a158-27e4094bf8aa"
+    movie_id: "53502cf0-950c-4217-b3bc-14b083b65332"
+    author: "Bruno Estévez"
+    rating: 86
+    review: "Crowe is a monolith and Phoenix is a sniveling wonder. The history is nonsense and the myth-making is superb."
+    timestamp: "2016-05-05T19:08:27Z"
+
+  - id: "ef6c7fff-0647-4cf5-b416-2875ec8d410a"
+    movie_id: "53502cf0-950c-4217-b3bc-14b083b65332"
+    author: "Helena Pankova"
+    rating: 68
+    review: "The digital Colosseum has aged badly and the plot is a straight line. Great score, though, and I do keep rewatching it."
+    timestamp: "2019-10-27T11:52:43Z"
+
+  - id: "d251316c-d4b0-41a8-9de9-dec8b6da4ffc"
+    movie_id: "53502cf0-950c-4217-b3bc-14b083b65332"
+    author: "shadeandwheat"
+    rating: 91
+    review: "A big swing at a big historical epic that mostly connects. Oliver Reed's final performance deserved better than a green screen."
+    timestamp: "2023-06-30T16:14:58Z"
+
+  # The Prestige
+  - id: "2960c771-6a5a-4bd4-8b21-38e6371814c0"
+    movie_id: "06a27d58-91ea-4371-a6b0-632f1f1e8d8f"
+    author: "Ingrid Solheim"
+    rating: 93
+    review: "The most rewatchable Nolan because the second viewing is a completely different film. Bale and Jackman are both playing two people at once."
+    timestamp: "2018-10-20T22:41:06Z"
+
+  - id: "1a9500bf-279d-4543-b3df-9925d5d998b7"
+    movie_id: "06a27d58-91ea-4371-a6b0-632f1f1e8d8f"
+    author: "pledge_turn_prestige"
+    rating: 85
+    review: "The Tesla detour is a cheat and I forgive it entirely because the last ten minutes are that good."
+    timestamp: "2021-07-03T14:19:37Z"
+
+  # Back to the Future
+  - id: "f76d683d-39c6-407f-a705-8c4b3312e91d"
+    movie_id: "1f7f100b-c996-42fc-8ab2-91bb916fa50d"
+    author: "Corinne Dubois"
+    rating: 96
+    review: "The tightest screenplay of the decade. Every joke in the first act pays off in the third and none of it feels like homework."
+    timestamp: "2015-07-03T18:26:14Z"
+
+  - id: "85ed4f02-9ab4-4ff2-8a2a-dbcb7c30a9c8"
+    movie_id: "1f7f100b-c996-42fc-8ab2-91bb916fa50d"
+    author: "flux_capacitor_ed"
+    rating: 98
+    review: "Lloyd and Fox have chemistry that should not be possible across a forty year age gap. Endlessly delightful."
+    timestamp: "2017-10-21T02:53:29Z"
+
+  - id: "9c5f0a5a-150c-43ff-bd3b-72db13e169d4"
+    movie_id: "1f7f100b-c996-42fc-8ab2-91bb916fa50d"
+    author: "Malik Osei"
+    rating: 80
+    review: "Perfectly constructed, though a couple of the 1955 gags land badly in 2020. Still an easy yes."
+    timestamp: "2020-11-29T15:37:48Z"
+
+  - id: "1735d3c9-53d6-4ff9-8967-c0b5f278235b"
+    movie_id: "1f7f100b-c996-42fc-8ab2-91bb916fa50d"
+    author: "Sofia Marchetti"
+    rating: 90
+    review: "Showed my kids and they were locked in from the skateboard chase onward. Some things just work."
+    timestamp: "2024-05-11T20:04:22Z"
+
+  # Jurassic Park
+  - id: "06bf34a3-2338-4bf3-b3d4-8fd5331eba94"
+    movie_id: "b2fe7455-6276-4fd1-9af9-c95a67c82e4c"
+    author: "Trevor Nkosi"
+    rating: 94
+    review: "The restraint is the special effect. Spielberg makes you wait, and the ripple in the water glass does more than any modern set piece."
+    timestamp: "2016-06-11T19:15:33Z"
+
+  - id: "76c5e4b0-f8c5-431d-a171-8f62a525448d"
+    movie_id: "b2fe7455-6276-4fd1-9af9-c95a67c82e4c"
+    author: "raptor_paddock"
+    rating: 92
+    review: "Practical dinosaurs plus sparing CGI equals effects that still hold thirty years on. The kitchen scene terrified me as a child and it still lands."
+    timestamp: "2019-08-16T23:42:57Z"
+
+  - id: "c43492dd-ad3c-40d1-a4ac-a406b7eff9e1"
+    movie_id: "b2fe7455-6276-4fd1-9af9-c95a67c82e4c"
+    author: "Marisol Quintero"
+    rating: 77
+    review: "The human characters are thin and the theme park is the real star. That is fine, I came for the theme park."
+    timestamp: "2022-05-08T12:31:11Z"
+
+  # The Departed
+  - id: "3ee45ffb-03c2-4a36-b59c-ee9891f9a3db"
+    movie_id: "9d4627dc-1113-47c3-81ca-c090e99318c4"
+    author: "Sean Halloran"
+    rating: 89
+    review: "Nicholson is chewing the scenery flat and it somehow serves the film. The phone tension in the second half is unbearable in the best way."
+    timestamp: "2018-10-06T21:27:44Z"
+
+  - id: "c0eae93e-52fa-4313-a540-0b5cf09b4b25"
+    movie_id: "9d4627dc-1113-47c3-81ca-c090e99318c4"
+    author: "southie_frames"
+    rating: 82
+    review: "A very good Scorsese that took the Oscar the great ones didn't. The original is leaner but this cast is a joy."
+    timestamp: "2021-04-24T17:09:26Z"
+
+  # Whiplash
+  - id: "e1c4196b-bbe4-4243-b17a-253bb7a8620e"
+    movie_id: "10bbffac-18ac-4e36-9d4f-ad787264f135"
+    author: "Dinah Abramowicz"
+    rating: 96
+    review: "Cut like a thriller and scored like a fight. The last nine minutes are the best editing I have seen this decade."
+    timestamp: "2017-10-10T20:38:15Z"
+
+  - id: "ce3c496d-48fd-4dc2-8474-c2e6fde9e18c"
+    movie_id: "10bbffac-18ac-4e36-9d4f-ad787264f135"
+    author: "not_my_tempo"
+    rating: 91
+    review: "Simmons is a horror villain and the film is smart enough not to let you decide whether it worked."
+    timestamp: "2020-03-27T13:56:48Z"
+
+  - id: "af2e497a-ae07-4f40-8247-dd7a34b38713"
+    movie_id: "10bbffac-18ac-4e36-9d4f-ad787264f135"
+    author: "Roland Ferreira"
+    rating: 63
+    review: "As a working musician, almost nothing about the conservatory rings true. As a film about obsession it is undeniable."
+    timestamp: "2023-07-14T09:22:31Z"
+
+  # Parasite
+  - id: "67ce2d7f-e62b-4ca0-9e7c-9d66e68afc43"
+    movie_id: "4c95b586-27cd-4e2f-b514-21ed942a011c"
+    author: "Hyejin Seo"
+    rating: 99
+    review: "The tonal shift at the halfway mark is the most audacious thing in recent memory and it is set up in the architecture from the first shot."
+    timestamp: "2019-11-30T18:44:52Z"
+
+  - id: "94be8fc0-e694-42d5-a0ec-8ccc15f730ab"
+    movie_id: "4c95b586-27cd-4e2f-b514-21ed942a011c"
+    author: "stairs_and_class"
+    rating: 95
+    review: "Every staircase means something. Watch it twice and the film becomes a floor plan of the whole economy."
+    timestamp: "2020-10-19T22:11:07Z"
+
+  - id: "b6821c15-f3a6-481f-afd9-78294f976d85"
+    movie_id: "4c95b586-27cd-4e2f-b514-21ed942a011c"
+    author: "Owen Prendergast"
+    rating: 87
+    review: "Funnier than its reputation suggests, which makes the last act hurt more. The rainstorm sequence is masterful."
+    timestamp: "2022-08-23T14:29:38Z"
+
+  - id: "968fb729-bfa9-4046-898d-61d9c7198be8"
+    movie_id: "4c95b586-27cd-4e2f-b514-21ed942a011c"
+    author: "Lucia Mendoza"
+    rating: 92
+    review: "Bong balances four genres without dropping one. I have shown this to six people and all six had a different favourite scene."
+    timestamp: "2024-03-17T19:53:24Z"
+
+  # Apocalypse Now
+  - id: "63eaba9a-be97-4db8-9759-a233dc2f0426"
+    movie_id: "b42d080c-c80c-4172-9bbf-239110c1a7e6"
+    author: "Gerald Winters"
+    rating: 94
+    review: "The helicopter attack is the loudest thing in cinema and the last half hour is the quietest. A film that survived its own production."
+    timestamp: "2017-08-15T20:16:41Z"
+
+  - id: "d61ad6dc-3971-4948-91c2-0eb8ab1fcd52"
+    movie_id: "b42d080c-c80c-4172-9bbf-239110c1a7e6"
+    author: "river_upstream"
+    rating: 72
+    review: "Magnificent for two hours and then Brando mumbles the theme at me in the dark. The Redux cut makes this worse, not better."
+    timestamp: "2021-02-09T11:34:58Z"
+
+  # Memento
+  - id: "ecda609c-2d87-4c09-8bbf-b4f4982661fe"
+    movie_id: "e5093e84-f689-468e-84ef-a450aac0d5cb"
+    author: "Beatriz Salgado"
+    rating: 92
+    review: "The structure is not a puzzle to solve, it is a way of putting you inside a broken head. Brutally effective."
+    timestamp: "2016-09-05T21:48:19Z"
+
+  - id: "94b77cc3-dcd4-4376-ad8d-78833f219bbf"
+    movie_id: "e5093e84-f689-468e-84ef-a450aac0d5cb"
+    author: "polaroid_notes"
+    rating: 88
+    review: "Pearce is doing subtle work that the reverse chronology almost hides. The chronological edit floating around proves how much the form matters."
+    timestamp: "2019-05-23T15:03:36Z"
+
+  - id: "979aedc8-806e-44cb-8be5-00afeb61c3c7"
+    movie_id: "e5093e84-f689-468e-84ef-a450aac0d5cb"
+    author: "Anders Kristoffersen"
+    rating: 79
+    review: "Ingenious and a little cold. The noir plotting underneath is thinner than the gimmick makes it look."
+    timestamp: "2022-12-01T12:21:53Z"
+
+  # Eternal Sunshine of the Spotless Mind
+  - id: "778044f3-442d-412c-a7cd-20c6f8ac999c"
+    movie_id: "e897a2c0-a536-42fd-8f81-559cd4088198"
+    author: "Perpetua Adeyemi"
+    rating: 97
+    review: "The most honest film about a relationship I have seen, and it is disguised as a science fiction comedy. The beach house collapsing undid me."
+    timestamp: "2018-03-19T19:37:28Z"
+
+  - id: "81dfdf1e-9566-4b0e-91b9-905ec4b87d44"
+    movie_id: "e897a2c0-a536-42fd-8f81-559cd4088198"
+    author: "meet_me_in_montauk"
+    rating: 93
+    review: "Carrey has never been better and Gondry's practical trickery makes the memory collapse feel handmade. Devastating and warm at once."
+    timestamp: "2021-02-14T23:05:44Z"
+
+  # Blade Runner 2049
+  - id: "8d435b9d-ad9f-46e3-85e0-4fc5931393c7"
+    movie_id: "ffc2076a-1aeb-41d2-953b-99d683389a1f"
+    author: "Vera Antonova"
+    rating: 94
+    review: "Deakins finally got his Oscar and every single frame explains why. Slow in a way that respects your attention."
+    timestamp: "2018-10-06T22:19:31Z"
+
+  - id: "f4d75173-326e-4af3-9042-ade58bf9303c"
+    movie_id: "ffc2076a-1aeb-41d2-953b-99d683389a1f"
+    author: "spinner_pilot"
+    rating: 86
+    review: "Better than it had any right to be. Joi is the most interesting idea in either film and the script only half explores it."
+    timestamp: "2020-12-07T16:42:08Z"
+
+  - id: "7e74a0e0-58c3-4240-be59-6e89c079dcac"
+    movie_id: "ffc2076a-1aeb-41d2-953b-99d683389a1f"
+    author: "Ismail Cherif"
+    rating: 65
+    review: "Beautiful and inert. Two hours and forty minutes of production design in search of a pulse."
+    timestamp: "2023-04-11T10:57:22Z"
+
+  # Mad Max: Fury Road
+  - id: "c9107466-526f-4c56-9aff-729603bd8ed6"
+    movie_id: "80f0f5d4-79df-49d7-aa3c-3b5bb30ab3a1"
+    author: "Tasha Byrd"
+    rating: 98
+    review: "Visual storytelling of the highest order. Almost no exposition and I understood every faction, every motive, every road."
+    timestamp: "2016-05-15T20:31:47Z"
+
+  - id: "9f09fdfd-8dd5-472e-8b3b-da7fe843a195"
+    movie_id: "80f0f5d4-79df-49d7-aa3c-3b5bb30ab3a1"
+    author: "witness_me_77"
+    rating: 100
+    review: "Practical stunts, a real convoy, and centre-framed action you can actually follow. The chrome spray shot lives in my head."
+    timestamp: "2017-06-28T01:14:59Z"
+
+  - id: "5035c515-6b8d-4da5-933d-4b8e06338c4d"
+    movie_id: "80f0f5d4-79df-49d7-aa3c-3b5bb30ab3a1"
+    author: "Gaspard Lemieux"
+    rating: 90
+    review: "Furiosa is the protagonist and the title is a misdirection. Miller made a two hour chase scene with a complete character arc inside it."
+    timestamp: "2020-07-16T14:48:12Z"
+
+  - id: "c631a5d9-0df9-45bc-ad5f-8fa08a47dd0e"
+    movie_id: "80f0f5d4-79df-49d7-aa3c-3b5bb30ab3a1"
+    author: "Ndidi Okafor"
+    rating: 76
+    review: "Technically astonishing and emotionally a bit thin on a second watch. The black and white cut is the one to see."
+    timestamp: "2023-10-05T18:26:35Z"
+
+  # Spirited Away
+  - id: "ae998203-7ba8-425e-b260-bfb02afcf8cb"
+    movie_id: "c2f37c15-c66b-41ca-a11d-2fae4b2105c9"
+    author: "Haruka Nishimura"
+    rating: 99
+    review: "The train sequence over the water is the most peaceful five minutes in animation. No villain, no lesson, just a girl learning to be brave."
+    timestamp: "2017-07-20T19:22:14Z"
+
+  - id: "92dab5f1-b478-4eb9-8286-cec84761701c"
+    movie_id: "c2f37c15-c66b-41ca-a11d-2fae4b2105c9"
+    author: "bathhouse_spirits"
+    rating: 96
+    review: "Miyazaki trusts children with strangeness in a way western animation never does. Every background is a painting."
+    timestamp: "2020-04-18T13:44:39Z"
+
+  - id: "bbba1ea1-c756-40e8-9de9-4849414998d1"
+    movie_id: "c2f37c15-c66b-41ca-a11d-2fae4b2105c9"
+    author: "Elliot Ashworth"
+    rating: 84
+    review: "The middle drifts and I have never minded. Watch it subtitled, the dub flattens Yubaba badly."
+    timestamp: "2022-09-26T17:11:02Z"
+
+  # Oldboy
+  - id: "c162db46-6694-4b72-a8d6-7b50f2dc57d0"
+    movie_id: "91582478-d373-49a9-9108-8d642fb495c5"
+    author: "Jae-won Lim"
+    rating: 91
+    review: "The hallway fight is one unbroken take of exhausted, ugly violence and it is the only honest action scene of its era. The ending is a wound."
+    timestamp: "2019-11-21T22:57:48Z"
+
+  # Alien
+  - id: "9418dadf-5d65-4c1d-8523-95857fefea4c"
+    movie_id: "1c62febb-0a24-4ac2-8816-ca93ce4ce02f"
+    author: "Constance Dubček"
+    rating: 96
+    review: "A haunted house with a spaceship for a house. The crew talk like tired contractors and that is what makes the terror work."
+    timestamp: "2016-05-25T21:39:26Z"
+
+  - id: "e5433e10-bb5e-48e6-ae1a-643943279ac9"
+    movie_id: "1c62febb-0a24-4ac2-8816-ca93ce4ce02f"
+    author: "nostromo_log"
+    rating: 93
+    review: "Scott shows the creature for maybe four minutes total. Modern horror should take notes."
+    timestamp: "2019-10-31T02:16:53Z"
+
+  - id: "18cef4d9-936c-42cd-af21-b2424613bfdc"
+    movie_id: "1c62febb-0a24-4ac2-8816-ca93ce4ce02f"
+    author: "Pierre-Luc Gagné"
+    rating: 87
+    review: "Slower than its reputation and better for it. Weaver becomes the lead almost by accident and owns the last twenty minutes."
+    timestamp: "2022-03-08T15:28:41Z"
+
+  # 2001: A Space Odyssey
+  - id: "a97160d1-fb43-4922-9738-52177609a1ec"
+    movie_id: "e8eaff48-d3f4-4691-91f3-b8ea0b79c555"
+    author: "Alastair Finney"
+    rating: 97
+    review: "Sixty years on and the effects are still convincing because Kubrick built things instead of drawing them. Demands patience and repays it."
+    timestamp: "2018-04-02T20:11:37Z"
+
+  - id: "77732e9f-ee24-488a-bc62-590b542c1939"
+    movie_id: "e8eaff48-d3f4-4691-91f3-b8ea0b79c555"
+    author: "monolith_watch"
+    rating: 100
+    review: "The pod bay conversation with HAL is the best acted scene in the film and one of the performers is a red light."
+    timestamp: "2019-07-15T23:33:19Z"
+
+  - id: "7accc09c-af0c-4b88-8238-b22bf480bb93"
+    movie_id: "e8eaff48-d3f4-4691-91f3-b8ea0b79c555"
+    author: "Bianca Torretti"
+    rating: 58
+    review: "I understand what it is doing and I was bored for long stretches anyway. The Star Gate sequence is worth the wait, barely."
+    timestamp: "2021-05-30T12:04:55Z"
+
+  - id: "a47b2122-c9e8-43a7-b23a-9c1f1f7339e4"
+    movie_id: "e8eaff48-d3f4-4691-91f3-b8ea0b79c555"
+    author: "Sipho Dlamini"
+    rating: 89
+    review: "Less a story than an argument about scale. Saw it projected on 70mm and it reorganised my sense of what film can do."
+    timestamp: "2024-06-08T18:47:13Z"
+
+  # There Will Be Blood
+  - id: "dd67585e-78cd-4637-a3f2-e1c1d2d3ffd2"
+    movie_id: "e377bfba-2bb8-4165-9e45-420a1c8525e9"
+    author: "Judith Marlowe"
+    rating: 95
+    review: "Day-Lewis builds a man out of appetite and Greenwood's score scrapes at your nerves for two and a half hours. Overwhelming."
+    timestamp: "2018-12-26T21:52:08Z"
+
+  - id: "6b0cf5eb-f4e6-4b67-bac9-25ffc680e3f7"
+    movie_id: "e377bfba-2bb8-4165-9e45-420a1c8525e9"
+    author: "derrick_and_oil"
+    rating: 83
+    review: "The final scene is either the best or worst thing in it depending on my mood. The first fifteen wordless minutes are perfect either way."
+    timestamp: "2021-08-14T16:19:44Z"
+
+  # Chinatown
+  - id: "a9ad793f-3e9f-40c5-9f2a-6a96148e2cd0"
+    movie_id: "0da524e5-2013-4ba8-b06d-a9be2e9b70c8"
+    author: "Frances Oyelaran"
+    rating: 93
+    review: "The screenplay is taught in classrooms for a reason. Nicholson spends the whole film one step behind and so do you."
+    timestamp: "2020-06-20T19:26:31Z"
+
+  # The Truman Show
+  - id: "3c2efb4f-2770-4111-8703-28d5abfaec99"
+    movie_id: "47c57224-239c-42b2-8e6b-4fb1296ff072"
+    author: "Georgia Papadakis"
+    rating: 91
+    review: "Predicted the next twenty-five years of culture and did it as a gentle comedy. Carrey's turn from cheer to panic is beautifully calibrated."
+    timestamp: "2017-06-05T20:43:57Z"
+
+  - id: "27fcbd77-43d9-49d0-9f12-bea0f66c382f"
+    movie_id: "47c57224-239c-42b2-8e6b-4fb1296ff072"
+    author: "cue_the_sun"
+    rating: 88
+    review: "The high angle camera tricks make you complicit and I have never shaken that. Weir's best film."
+    timestamp: "2020-08-12T14:07:23Z"
+
+  - id: "ff02d9a3-0617-46f7-a6d5-6e2c9645d60c"
+    movie_id: "47c57224-239c-42b2-8e6b-4fb1296ff072"
+    author: "Tobias Ekwueme"
+    rating: 75
+    review: "A brilliant premise that resolves a bit too easily. Still, the last shot on the staircase is unforgettable."
+    timestamp: "2023-01-19T11:35:48Z"
+
+  # Taxi Driver
+  - id: "cf4ef557-bbd1-49a4-8a5e-7abee2f52623"
+    movie_id: "8f804187-7980-456a-abb0-60b7907fd370"
+    author: "Renata Kowalczyk"
+    rating: 94
+    review: "Scorsese films a city as a fever. De Niro is playing a man narrating his own self-justification and the film never once agrees with him."
+    timestamp: "2019-02-08T22:14:36Z"
+
+  - id: "bf6d3815-e6ca-4e9c-811c-4cd6f508b917"
+    movie_id: "8f804187-7980-456a-abb0-60b7907fd370"
+    author: "night_shift_cab"
+    rating: 85
+    review: "Hard to sit with and meant to be. Herrmann's final score turns the whole thing into a bad dream."
+    timestamp: "2022-04-30T17:41:19Z"
+
+  # Heat
+  - id: "85275c4c-27ac-49e3-a6ea-58f338e5d0b9"
+    movie_id: "d886aa99-f732-401b-b3a3-d672eaf18cea"
+    author: "Dominic Vasilenko"
+    rating: 92
+    review: "The downtown shootout has the best gunfire sound design ever recorded, and the diner scene earns every bit of its reputation."
+    timestamp: "2017-12-15T21:08:44Z"
+
+  - id: "9cbb61bb-4020-4dca-9403-643ff180cf5e"
+    movie_id: "d886aa99-f732-401b-b3a3-d672eaf18cea"
+    author: "Aisling Doherty"
+    rating: 78
+    review: "Nearly three hours and at least one subplot too many. When it is locked on the two leads, nothing touches it."
+    timestamp: "2021-01-22T13:52:11Z"
+
+  # Rear Window
+  - id: "abb064cd-fe78-448c-960b-b6ec9eeb0143"
+    movie_id: "5a675ed1-1081-464c-a066-7e7ed7a4e0ed"
+    author: "Margaret Ashby"
+    rating: 95
+    review: "One set, one point of view, and more tension than any film with a budget ten times the size. Kelly steals it outright."
+    timestamp: "2019-09-01T18:33:27Z"
+
+  # Vertigo
+  - id: "fdfee4a5-e9e9-4db8-b02a-72e571161d36"
+    movie_id: "9fd211ba-7de0-424b-a908-6bc899466cc8"
+    author: "Étienne Baril"
+    rating: 90
+    review: "The most uncomfortable film Hitchcock made and probably the most personal. That green light through the hotel window is unforgettable."
+    timestamp: "2018-05-09T20:26:52Z"
+
+  - id: "93104124-ad6a-49e6-8651-bee57f87067b"
+    movie_id: "9fd211ba-7de0-424b-a908-6bc899466cc8"
+    author: "dizzy_spiral"
+    rating: 69
+    review: "The second half is remarkable and the first drags badly. I know it tops the polls, I just find it more admirable than gripping."
+    timestamp: "2022-06-17T15:14:38Z"
+
+  # Psycho
+  - id: "4ee1ae01-def5-483d-ae0e-dcca1b753c31"
+    movie_id: "b9357e86-2996-40da-8ca8-583910851f1e"
+    author: "Vivian Castellanos"
+    rating: 94
+    review: "Killing your lead at the forty minute mark still feels transgressive. Perkins is unbearably sad in a way the sequels forgot."
+    timestamp: "2016-09-08T21:44:15Z"
+
+  - id: "89314af4-477d-4899-876f-59018a7d6aa2"
+    movie_id: "b9357e86-2996-40da-8ca8-583910851f1e"
+    author: "bates_motel_vacancy"
+    rating: 91
+    review: "The shower scene is seventy-eight cuts and no gore. The strings do the stabbing."
+    timestamp: "2019-10-13T23:19:41Z"
+
+  - id: "3a0089d2-b12b-436b-9b9a-af51399d720a"
+    movie_id: "b9357e86-2996-40da-8ca8-583910851f1e"
+    author: "Kwame Boateng"
+    rating: 82
+    review: "The psychiatrist's closing explanation is a needless ten minutes on an otherwise ruthless film."
+    timestamp: "2023-11-02T12:37:29Z"
+
+  # Casablanca
+  - id: "60ef331b-3e4f-4884-bef8-c546dc3ea3b9"
+    movie_id: "9297fad6-4d50-4f6e-8afb-18fe32648bab"
+    author: "Eleanor Whitcombe"
+    rating: 96
+    review: "Written on the fly and it plays like it was carved. Every supporting player has a complete life behind their eyes."
+    timestamp: "2017-11-26T19:52:07Z"
+
+  - id: "bcc7ae99-64c8-4e39-9a45-0eddb598bc24"
+    movie_id: "9297fad6-4d50-4f6e-8afb-18fe32648bab"
+    author: "usual_suspects_rounded"
+    rating: 92
+    review: "The Marseillaise scene in the cafe gets me every single time. Rains is the best thing in it and it is not close."
+    timestamp: "2021-12-24T16:28:53Z"
+
+  # Full Metal Jacket
+  - id: "5fcb5390-7303-4827-b3f5-137303e390f6"
+    movie_id: "26b3a32c-5480-4c96-a0b8-0882ac894cb6"
+    author: "Duane Whitaker"
+    rating: 87
+    review: "Two films stapled together and the first one is a masterpiece. Ermey rewrote his own part and it shows in every line."
+    timestamp: "2018-06-26T20:15:34Z"
+
+  - id: "298dba93-0b9e-4677-8722-c59f991d3543"
+    movie_id: "26b3a32c-5480-4c96-a0b8-0882ac894cb6"
+    author: "parris_island_79"
+    rating: 71
+    review: "The Hue section never recovers the intensity of boot camp. Deliberate, probably. Still frustrating."
+    timestamp: "2021-09-30T14:41:09Z"
+
+  # Dune
+  - id: "8211d7be-a06d-4800-ae3f-9fbef45285a1"
+    movie_id: "b330dc82-ff6b-4114-9122-e3f862986b46"
+    author: "Zainab Qureshi"
+    rating: 92
+    review: "Villeneuve made the unfilmable book legible without flattening it. The scale of the ornithopters and the sound of the voice are worth a theatre."
+    timestamp: "2021-10-22T21:37:18Z"
+
+  - id: "985b2908-a910-4a89-9d4b-af00a11d13e1"
+    movie_id: "b330dc82-ff6b-4114-9122-e3f862986b46"
+    author: "spice_must_flow"
+    rating: 85
+    review: "Half a film, and it says so on the tin. As setup it is gorgeous, though I wanted more of Jessica and less of the dream montages."
+    timestamp: "2022-07-09T13:25:44Z"
+
+  - id: "91480a99-3312-4d1f-9f20-7208fb1d4518"
+    movie_id: "b330dc82-ff6b-4114-9122-e3f862986b46"
+    author: "Hendrik Vos"
+    rating: 67
+    review: "Immaculate production design in service of a very slow prologue. I admired it and checked my watch twice."
+    timestamp: "2023-05-27T17:58:31Z"
+
+  - id: "c710070b-d7e7-4b0d-86c4-40a3b1f089b5"
+    movie_id: "b330dc82-ff6b-4114-9122-e3f862986b46"
+    author: "Amara Diallo"
+    rating: 89
+    review: "Rewatched before the sequel and it plays much better knowing where it stops. Chalamet is better than I first gave him credit for."
+    timestamp: "2024-02-24T19:12:56Z"
+
+  # Everything Everywhere All at Once
+  - id: "dbac5a3a-1747-4f33-b142-267ffcb59ae8"
+    movie_id: "2f11b5a1-fbac-452a-be7a-72fff3fd1cb5"
+    author: "Chen Wei-Ling"
+    rating: 95
+    review: "Chaotic for two hours and then it turns out every absurd bit was building an argument about kindness. Yeoh and Hsu are extraordinary."
+    timestamp: "2022-03-25T22:04:37Z"
+
+  - id: "5c80f8ed-8bd6-4af8-ac3b-c069e250f21e"
+    movie_id: "2f11b5a1-fbac-452a-be7a-72fff3fd1cb5"
+    author: "googly_eyes_forever"
+    rating: 98
+    review: "The rock scene should not work. It made me cry in a laundromat of a movie about hot dog fingers."
+    timestamp: "2022-11-18T15:41:22Z"
+
+  - id: "f1a7eefb-9cfd-4e61-b740-f8edb8449cda"
+    movie_id: "2f11b5a1-fbac-452a-be7a-72fff3fd1cb5"
+    author: "Rupert Ashland"
+    rating: 52
+    review: "Exhausting. The editing never lets a single emotional beat breathe, and by the end I was numb rather than moved."
+    timestamp: "2023-08-06T11:19:48Z"
+
+  # Arrival
+  - id: "bed9e5dc-a3a2-4a7c-93b6-6e02d4f25bb7"
+    movie_id: "3ffc6e4a-83b8-4981-98d6-78b121265c13"
+    author: "Solveig Nyholm"
+    rating: 94
+    review: "A first contact film where the weapon is grammar. The structural reveal recontextualises the opening and it is entirely fair about it."
+    timestamp: "2017-11-11T20:29:14Z"
+
+  - id: "85ce4cf8-4b3c-4acd-bd6d-81094ce41689"
+    movie_id: "3ffc6e4a-83b8-4981-98d6-78b121265c13"
+    author: "heptapod_b"
+    rating: 90
+    review: "Adams carries the whole thing on quiet attention. Jóhannsson's score is a character in its own right."
+    timestamp: "2020-11-11T14:53:39Z"
+
+  - id: "8e14bb3f-87b4-4783-818a-8712d5fcd104"
+    movie_id: "3ffc6e4a-83b8-4981-98d6-78b121265c13"
+    author: "Abdias Mensah"
+    rating: 80
+    review: "The military subplot is boilerplate and nearly sinks the third act. The rest is the best science fiction of its decade."
+    timestamp: "2023-02-23T17:36:05Z"
+
+  # The Grand Budapest Hotel
+  - id: "3d838115-a733-47ee-ab07-cfec013bb47b"
+    movie_id: "af51a992-b231-4ecd-b115-989a2a0ddfe1"
+    author: "Clarisse Beaumont"
+    rating: 91
+    review: "The most Wes Anderson of the Wes Andersons and underneath the symmetry it is a film about fascism eating a continent. Fiennes is a revelation."
+    timestamp: "2018-03-28T19:47:26Z"
+
+  - id: "f8cb4a2a-c487-4160-969f-957fb51a81b0"
+    movie_id: "af51a992-b231-4ecd-b115-989a2a0ddfe1"
+    author: "mendls_box"
+    rating: 73
+    review: "Delightful and weightless. The aspect ratio shifts are a lovely trick I noticed more than I felt."
+    timestamp: "2021-05-14T13:22:51Z"

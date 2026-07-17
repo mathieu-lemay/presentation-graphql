@@ -1,0 +1,90 @@
+name: graphql-presentation-services
+
+x-otel-env: &x-otel-env
+  OTEL_TRACES_EXPORTER: otlp
+  OTEL_METRICS_EXPORTER: none
+  OTEL_EXPORTER_OTLP_ENDPOINT: http://tempo:4318
+
+x-common-env: &x-common-env
+  GIN_MODE: release
+  MIME_LOG_LEVEL: "${MIME_LOG_LEVEL:-debug}"
+  MIME_LOG_OUTPUT_FORMAT: "${MIME_LOG_OUTPUT_FORMAT:-console}"
+  MIME_DEBUG: 1
+  MIME_SERVICE_VERSION: 0.0.1
+  DD_ENV: dev
+  <<: *x-otel-env
+
+services:
+  movies-api:
+    image: movies-api:dev
+    build:
+      context: ./movies-api
+      ssh:
+        - default
+    environment:
+      <<: *x-common-env
+      MIME_SERVICE_NAME: movies-api
+      OTEL_RESOURCE_ATTRIBUTES: service.name=movies-api,service.version=0.0.0-dev
+    ports:
+      - 8880:8080
+    stop_grace_period: 500ms
+
+  reviews-api:
+    image: reviews-api:dev
+    build:
+      context: ./reviews-api
+      ssh:
+        - default
+    environment:
+      <<: *x-common-env
+      MIME_SERVICE_NAME: reviews-api
+      OTEL_RESOURCE_ATTRIBUTES: service.name=reviews-api,service.version=0.0.0-dev
+    ports:
+      - 8881:8080
+    stop_grace_period: 500ms
+
+  supergraph:
+    image: ghcr.io/apollographql/rover:0.41.0
+    entrypoint:
+      - bash
+    command:
+      - -c
+      - "rover supergraph compose --config /rover/config.yml > /output/supergraph.graphql"
+    user: root
+    environment:
+      APOLLO_ELV2_LICENSE: accept
+      <<: *x-otel-env
+    volumes:
+      - ./config/supergraph.yml:/rover/config.yml:ro
+      - supergraph:/output
+    depends_on:
+      movies-api:
+        condition: service_healthy
+      reviews-api:
+        condition: service_healthy
+
+  router:
+    image: "ghcr.io/apollographql/router:v2.16.0"
+    ports:
+      - "4000:4000"
+    volumes:
+      - "./config/router.yml:/etc/router/config.yml:ro"
+      - "supergraph:/etc/supergraph:ro"
+    command:
+      - --config
+      - /etc/router/config.yml
+      - --supergraph
+      - /etc/supergraph/supergraph.graphql
+      - --hot-reload
+      - --dev
+    depends_on:
+      supergraph:
+        condition: service_completed_successfully
+
+volumes:
+  supergraph:
+
+networks:
+  default:
+    name: mime-services
+    external: true

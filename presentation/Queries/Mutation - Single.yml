@@ -1,0 +1,31 @@
+info:
+  name: Mutation - Single
+  type: graphql
+  seq: 5
+
+graphql:
+  method: POST
+  url: "{{baseUrl}}/graphql"
+  body:
+    query: |
+      mutation {
+        createMovie(
+          input: {
+            title: "Oppenheimer"
+            director: "Christopher Nolan"
+            releaseDate: "2023-07-21T00:00:00Z"
+            rating: R
+          }
+        ) {
+          id
+          title
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

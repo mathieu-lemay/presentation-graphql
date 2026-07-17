@@ -1,0 +1,115 @@
+schema {
+  query: MoviesQuery
+  mutation: MoviesMutation
+}
+
+#########
+# QUERY #
+#########
+
+type MoviesQuery {
+  """
+  Get a single movie.
+  """
+  movie(id: UUID!): Movie
+
+  """
+  Search for movies.
+  """
+  movies(
+    filter: MoviesFilter
+    first: Int
+    last: Int
+    after: String
+    before: String
+  ): MovieConnection
+}
+
+input MoviesFilter {
+  title: String
+  director: String
+  rating: MovieRating
+}
+
+type Movie {
+  """
+  ID of the movie.
+  """
+  id: UUID!
+
+  """
+  Title of the movie.
+  """
+  title: String!
+
+  """
+  Short synopsis of the movie.
+  """
+  synopsis: String
+
+  """
+  The movie's release date.
+  """
+  releaseDate: Time!
+
+  """
+  Name of the movie's director.
+  """
+  director: String!
+
+  """
+  The movie's age rating.
+  """
+  rating: MovieRating!
+
+  """
+  Similar movies you might like.
+  """
+  suggestions: [UUID!]
+}
+
+type MovieConnection {
+  edges: [MovieEdge!]!
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+type MovieEdge {
+  cursor: String!
+  node: Movie!
+}
+
+enum MovieRating {
+  UNRATED
+  G
+  PG
+  PG13
+  R
+  NC17
+}
+
+type PageInfo {
+  startCursor: String
+  endCursor: String
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+}
+
+############
+# MUTATION #
+############
+
+type MoviesMutation {
+  createMovie(input: CreateMovieInput!): Movie
+}
+
+input CreateMovieInput {
+  title: String!
+  synopsis: String
+  releaseDate: Time!
+  director: String!
+  rating: MovieRating!
+}
+
+scalar Time
+scalar UUID

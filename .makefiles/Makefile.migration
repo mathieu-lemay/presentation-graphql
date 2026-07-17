@@ -1,0 +1,31 @@
+MIGRATION_FOLDER    ?= "./migrations"
+ATLAS_CHECKSUM_FILE ?= "./migrations/atlas.sum"
+
+migration: ## Generate a new migration from the entities (`make migration desc="..."` to specify a description)
+	@if [ -z "$$desc" ]; then \
+		read -p "Enter migration description: " desc; \
+	fi; \
+	desc="$$(echo $${desc} | /usr/bin/tr '[A-Z] ' '[a-z]_' | sed -E 's/[^a-z0-9_-]//g;s/^_+//;s/_+$$//')"; \
+	atlas migrate diff --env local "$$desc"
+
+migration.new: ## Generate a new empty migration (`make migration.new desc="..."` to specify a description)
+	@if [ -z "$$desc" ]; then \
+		read -p "Enter migration description: " desc; \
+	fi; \
+	desc="$$(echo $${desc} | /usr/bin/tr '[A-Z] ' '[a-z]_' | sed -E 's/[^a-z0-9_-]//g;s/^_+//;s/_+$$//')"; \
+	atlas migrate new --env local "$$desc"
+
+migration.recreate: _migration.delete_latest migration ## Recreate the latest migration (`make migration.recreate desc="..."` to specify a description)
+
+_migration.delete_latest:
+	@LATEST_MIGRATION_FILE=$$(ls $(MIGRATION_FOLDER)/*.sql | sort -t '_' -k2,2n | tail -n 1); \
+	echo "Latest migration file: $${LATEST_MIGRATION_FILE}"; \
+	if [ -n "$${LATEST_MIGRATION_FILE}" ]; then \
+		echo "Deleting latest migration file: $${LATEST_MIGRATION_FILE}"; \
+		rm "$${LATEST_MIGRATION_FILE}"; \
+		echo "Deleted latest migration file: $${LATEST_MIGRATION_FILE}"; \
+	else \
+		echo "No migration files found."; \
+	fi;
+
+	atlas migrate hash

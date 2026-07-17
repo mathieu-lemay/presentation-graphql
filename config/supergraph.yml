@@ -1,0 +1,11 @@
+federation_version: =2.9.0
+
+subgraphs:
+  movies:
+    routing_url: http://movies-api:8080/graphql
+    schema:
+      subgraph_url: http://movies-api:8080/graphql
+  reviews:
+    routing_url: http://reviews-api:8080/graphql
+    schema:
+      subgraph_url: http://reviews-api:8080/graphql

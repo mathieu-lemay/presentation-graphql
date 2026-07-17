@@ -1,0 +1,27 @@
+info:
+  name: Query - Single
+  type: graphql
+  seq: 2
+
+graphql:
+  method: POST
+  url: "{{baseUrl}}/graphql"
+  body:
+    query: |
+      query {
+        movie(id: "a45084cd-8939-4d63-9aad-e7b5758388df") {
+          id
+          title
+          synopsis
+         	# Slow field, uncomment to show slow resolvers
+          #suggestions
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
