@@ -2,19 +2,15 @@ package resolver
 
 import (
 	"context"
-	"errors"
 	"fmt"
 
 	"github.com/google/uuid"
 	"github.com/rs/zerolog"
-	"github.com/samber/lo"
 
-	"github.com/mime-rona/mime-common/http/gql/paging"
 	"github.com/mime-rona/mime-common/logging"
 
 	graphql1 "github.com/mathieu-lemay/presentation-graphql/reviews-api/internal/graphql"
 	"github.com/mathieu-lemay/presentation-graphql/reviews-api/internal/graphql/model"
-	"github.com/mathieu-lemay/presentation-graphql/reviews-api/internal/service"
 )
 
 func (r *reviewsQueryResolver) Review(ctx context.Context, id uuid.UUID) (*model.Review, error) {
@@ -43,43 +39,7 @@ func (r *reviewsQueryResolver) Reviews(
 	after *string,
 	before *string,
 ) (*model.ReviewConnection, error) {
-	log := zerolog.Ctx(ctx)
-
-	page, err := paging.BuildPagination(first, last, after, before)
-	if err != nil {
-		log.Error().Err(err).Msg("Error getting pagination")
-		return nil, err
-	}
-
-	svcFilter := getReviewsFilter(filter)
-
-	// The schema exposes no pagination arguments, so the connection always holds every review.
-	reviews, err := r.ReviewsService.SearchReviews(ctx, page.Limit, page.Offset, svcFilter)
-	if err != nil {
-		log.Error().Err(err).Msg("error listing reviews")
-		return nil, errors.New("error listing reviews")
-	}
-
-	edges := lo.Map(reviews, func(review *service.Review, idx int) *model.ReviewEdge {
-		return &model.ReviewEdge{
-			Cursor: paging.EncodeCursor(page.Offset + idx),
-			Node:   model.MapReview(review),
-		}
-	})
-
-	totalCount, err := r.ReviewsService.Count(ctx, svcFilter)
-	if err != nil {
-		log.Error().Err(err).Msg("error counting reviews")
-		return nil, errors.New("error listing reviews")
-	}
-
-	resp := &model.ReviewConnection{
-		TotalCount: totalCount,
-		PageInfo:   (*model.PageInfo)(new(paging.GetPageInfo(page.Offset, len(edges), totalCount))),
-		Edges:      edges,
-	}
-
-	return resp, nil
+	return getReviews(ctx, r.ReviewsService, filter, nil, first, last, after, before)
 }
 
 func (r *Resolver) ReviewsQuery() graphql1.ReviewsQueryResolver { return &reviewsQueryResolver{r} }

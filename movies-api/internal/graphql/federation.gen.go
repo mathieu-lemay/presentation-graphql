@@ -153,6 +153,25 @@ func (ec *executionContext) resolveEntity(
 	}()
 
 	switch typeName {
+	case "Movie":
+		resolverName, err := entityResolverNameForMovie(ctx, rep)
+		if err != nil {
+			return nil, fmt.Errorf(`finding resolver for Entity "Movie": %w`, err)
+		}
+		switch resolverName {
+
+		case "findMovieByID":
+			id0, err := ec.unmarshalNUUID2githubᚗcomᚋgoogleᚋuuidᚐUUID(ctx, rep["id"])
+			if err != nil {
+				return nil, fmt.Errorf(`unmarshalling param 0 for findMovieByID(): %w`, err)
+			}
+			entity, err := ec.Resolvers.Entity().FindMovieByID(ctx, id0)
+			if err != nil {
+				return nil, fmt.Errorf(`resolving Entity "Movie": %w`, err)
+			}
+
+			return entity, nil
+		}
 	case "Review":
 		resolverName, err := entityResolverNameForReview(ctx, rep)
 		if err != nil {
@@ -196,6 +215,41 @@ func (ec *executionContext) resolveManyEntities(
 	default:
 		return errors.New("unknown type: " + typeName)
 	}
+}
+
+func entityResolverNameForMovie(ctx context.Context, rep EntityRepresentation) (string, error) {
+	// we collect errors because a later entity resolver may work fine
+	// when an entity has multiple keys
+	entityResolverErrs := []error{}
+	for {
+		var (
+			m   EntityRepresentation
+			val any
+			ok  bool
+		)
+		_ = val
+		// if all of the KeyFields values for this resolver are null,
+		// we shouldn't use use it
+		allNull := true
+		m = rep
+		val, ok = m["id"]
+		if !ok {
+			entityResolverErrs = append(entityResolverErrs,
+				fmt.Errorf("%w due to missing Key Field \"id\" for Movie", ErrTypeNotFound))
+			break
+		}
+		if allNull {
+			allNull = val == nil
+		}
+		if allNull {
+			entityResolverErrs = append(entityResolverErrs,
+				fmt.Errorf("%w due to all null value KeyFields for Movie", ErrTypeNotFound))
+			break
+		}
+		return "findMovieByID", nil
+	}
+	return "", fmt.Errorf("%w for Movie due to %v", ErrTypeNotFound,
+		errors.Join(entityResolverErrs...).Error())
 }
 
 func entityResolverNameForReview(ctx context.Context, rep EntityRepresentation) (string, error) {

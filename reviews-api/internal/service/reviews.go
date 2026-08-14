@@ -84,6 +84,7 @@ func (s *ReviewServiceImpl) Count(_ context.Context, filter *ReviewsFilter) (int
 }
 
 type ReviewsFilter struct {
+	MovieID   *uuid.UUID
 	Author    *string
 	Rating    *RatingFilter
 	Review    *string
@@ -101,6 +102,9 @@ func (f *ReviewsFilter) Predicate() func(*Review) bool {
 	timestampP := f.Timestamp.Predicate()
 
 	return func(r *Review) bool {
+		if f.MovieID != nil && *f.MovieID != r.MovieID {
+			return false
+		}
 		if f.Author != nil &&
 			!strings.Contains(strings.ToLower(r.Author), strings.ToLower(*f.Author)) {
 			return false

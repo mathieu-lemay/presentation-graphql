@@ -31,7 +31,7 @@ input MoviesFilter {
   rating: MovieRating
 }
 
-type Movie {
+type Movie @key(fields: "id") {
   """
   ID of the movie.
   """
