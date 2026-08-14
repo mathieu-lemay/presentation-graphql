@@ -8,6 +8,8 @@ import (
 	"io"
 	"strconv"
 	"time"
+
+	"github.com/google/uuid"
 )
 
 type CreateMovieInput struct {
@@ -47,6 +49,13 @@ type PageInfo struct {
 	HasNextPage     bool    `json:"hasNextPage"`
 	HasPreviousPage bool    `json:"hasPreviousPage"`
 }
+
+type Review struct {
+	MovieID uuid.UUID `json:"movieId"`
+	Movie   *Movie    `json:"movie,omitempty"`
+}
+
+func (Review) IsEntity() {}
 
 type MovieRating string
 

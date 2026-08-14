@@ -29,6 +29,8 @@ type Review struct {
 	Timestamp time.Time `json:"timestamp"`
 }
 
+func (Review) IsEntity() {}
+
 type ReviewConnection struct {
 	Edges      []*ReviewEdge `json:"edges"`
 	PageInfo   *PageInfo     `json:"pageInfo"`

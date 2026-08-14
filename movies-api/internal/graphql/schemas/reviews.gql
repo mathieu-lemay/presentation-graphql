@@ -1,0 +1,4 @@
+extend type Review @key(fields: "movieId") {
+  movieId: UUID! @external
+  movie: Movie
+}

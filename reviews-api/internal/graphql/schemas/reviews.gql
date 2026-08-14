@@ -30,7 +30,7 @@ input TimestampFilter {
   to: Time
 }
 
-type Review {
+type Review @key(fields: "movieId") {
   id: UUID!
   movieId: UUID!
   author: String!
