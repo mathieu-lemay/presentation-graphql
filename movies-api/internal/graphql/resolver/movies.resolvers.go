@@ -73,7 +73,7 @@ func (r *moviesQueryResolver) Movie(ctx context.Context, id uuid.UUID) (*model.M
 
 	log.Debug().Msg("Movie Resolver")
 
-	movie, err := r.MoviesService.GetMovie(ctx, id)
+	movie, err := loaders(ctx).movies.Load(ctx, id)
 	if err != nil {
 		log.Error().Err(err).Msg("error getting movie")
 	}
