@@ -51,33 +51,7 @@ func (r *reviewsQueryResolver) Reviews(
 		return nil, err
 	}
 
-	var svcFilter *service.ReviewsFilter
-
-	if filter != nil {
-		var svcRatingFilter *service.RatingFilter
-		var svcTimestampFilter *service.TimestampFilter
-
-		if filter.Rating != nil {
-			svcRatingFilter = &service.RatingFilter{
-				Min: filter.Rating.Min,
-				Max: filter.Rating.Max,
-			}
-		}
-
-		if filter.Timestamp != nil {
-			svcTimestampFilter = &service.TimestampFilter{
-				From: filter.Timestamp.From,
-				To:   filter.Timestamp.To,
-			}
-		}
-
-		svcFilter = &service.ReviewsFilter{
-			Author:    filter.Author,
-			Rating:    svcRatingFilter,
-			Review:    filter.Review,
-			Timestamp: svcTimestampFilter,
-		}
-	}
+	svcFilter := getReviewsFilter(filter)
 
 	// The schema exposes no pagination arguments, so the connection always holds every review.
 	reviews, err := r.ReviewsService.SearchReviews(ctx, page.Limit, page.Offset, svcFilter)
