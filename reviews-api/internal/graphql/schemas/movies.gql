@@ -1,0 +1,10 @@
+extend type Movie @key(fields: "id") {
+  id: UUID! @external
+  reviews(
+    filter: ReviewsFilter
+    first: Int
+    last: Int
+    after: String
+    before: String
+  ): ReviewConnection!
+}
