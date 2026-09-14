@@ -1,7 +1,7 @@
 info:
   name: Query - Variables
   type: graphql
-  seq: 10
+  seq: 8
 
 graphql:
   method: POST

@@ -1,5 +1,5 @@
 info:
-  name: Reviews With Movie - Dataloaders!
+  name: "Reviews With Movie 2: Dataloader Boogaloo"
   type: graphql
   seq: 13
 
@@ -9,30 +9,17 @@ graphql:
   body:
     query: |
       query {
-        reviews {
-          totalCount
-          pageInfo {
-            hasPreviousPage
-            hasNextPage
-            startCursor
-            endCursor
-          }
+        reviews(first: 10) {
           edges {
             cursor
             node {
               id
-              movieId
               author
               rating
               review
-              timestamp
-              # movie {
-              #   id
-              #   title
-              #   synopsis
-              #   releaseDate
-              #   director
-              # }
+              movie {
+                title
+              }
             }
           }
         }

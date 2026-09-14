@@ -1,7 +1,7 @@
 info:
   name: Reviews With Movie
   type: graphql
-  seq: 12
+  seq: 10
 
 graphql:
   method: POST
