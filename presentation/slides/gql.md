@@ -510,6 +510,36 @@ query {
 
 ---
 
+## Pagination: Examples
+
+Let's take a resolver that returns 20 items, and we have cursor `bG9s` that is the element at index `i=9`.
+
+| First | Last | After | Before | Result         |
+| ----- | ---- | ----- | ------ | -------------- |
+| 5     | -    | -     | -      | Items 0 to 4   |
+| 15    | -    | -     | -      | Items 0 to 14  |
+| 5     | -    | bG9s  | -      | Items 10 to 14 |
+| 15    | -    | bG9s  | -      | Items 10 to 19 |
+| 5     | -    | -     | bG9s   | Items 0 to 4   |
+| 15    | -    | -     | bG9s   | Items 0 to 8   |
+
+---
+
+## Pagination: Examples (cont.)
+
+Let's take a resolver that returns 20 items, and we have cursor `bG9s` that is the element at index `i=9`.
+
+| First | Last | After | Before | Result       |
+| ----- | ---- | ----- | ------ | ------------ |
+| -     | 5    | -     | -      | [INVALID]    |
+| -     | 15   | -     | -      | [INVALID]    |
+| -     | 5    | bG9s  | -      | [INVALID]    |
+| -     | 15   | bG9s  | -      | [INVALID]    |
+| -     | 5    | -     | bG9s   | Items 4 to 8 |
+| -     | 15   | -     | bG9s   | Items 0 to 8 |
+
+---
+
 ## Sub-Resolvers (Nested Resolvers)
 
 Each field on a type can have its own resolver.
