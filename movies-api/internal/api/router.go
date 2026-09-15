@@ -6,6 +6,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/rs/zerolog"
 
+	"github.com/mime-rona/mime-common/http/gql/subgraph"
 	"github.com/mime-rona/mime-common/http/gqlhandler"
 	"github.com/mime-rona/mime-common/http/health"
 	"github.com/mime-rona/mime-common/http/middlewares"
@@ -43,6 +44,11 @@ func CreateRouter(ctx context.Context) (router *gin.Engine, shutdown func(contex
 	}
 
 	movieService := &service.MovieServiceImpl{}
+	dlFactory := func() *resolver.Loaders {
+		return resolver.NewLoaders(movieService)
+	}
+
+	router.Use(subgraph.DataloaderInjectorMiddleware(dlFactory))
 
 	gqlHandler := graphqlHandler(movieService)
 

@@ -17,6 +17,7 @@ import (
 
 type MoviesService interface {
 	GetMovie(ctx context.Context, id uuid.UUID) (*Movie, error)
+	GetMovies(ctx context.Context, ids []uuid.UUID) ([]*Movie, error)
 	SearchMovies(ctx context.Context, limit int, offset int, filter *MoviesFilter) ([]*Movie, error)
 	Count(ctx context.Context, filter *MoviesFilter) (int, error)
 }
@@ -42,6 +43,29 @@ func (s *MovieServiceImpl) GetMovie(ctx context.Context, id uuid.UUID) (*Movie, 
 	}
 
 	return movie, nil
+}
+
+func (s *MovieServiceImpl) GetMovies(
+	ctx context.Context,
+	ids []uuid.UUID,
+) ([]*Movie, error) {
+	ctx, span := telemetry.StartSpan(ctx, fmt.Sprintf("service/GetMovies %+v", ids))
+	defer span.End()
+
+	zerolog.Ctx(ctx).Debug().Stringers("ids", zerolog.AsStringers(ids)).Msg("GetMovies")
+
+	if len(ids) == 0 {
+		return nil, nil
+	}
+
+	movies := Movies()
+	movies = slices.SortedFunc(slices.Values(movies), func(a, b *Movie) int {
+		return cmp.Compare(a.Title, b.Title)
+	})
+
+	return it.New(movies).Filter(func(movie *Movie) bool {
+		return slices.Contains(ids, movie.ID)
+	}).Collect()
 }
 
 func (s *MovieServiceImpl) SearchMovies(

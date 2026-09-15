@@ -1,6 +1,12 @@
 package resolver
 
-import "github.com/mathieu-lemay/presentation-graphql/movies-api/internal/service"
+import (
+	"context"
+
+	"github.com/mime-rona/mime-common/http/gql/subgraph"
+
+	"github.com/mathieu-lemay/presentation-graphql/movies-api/internal/service"
+)
 
 // This file will not be regenerated automatically.
 //
@@ -9,4 +15,8 @@ import "github.com/mathieu-lemay/presentation-graphql/movies-api/internal/servic
 
 type Resolver struct {
 	MoviesService service.MoviesService
+}
+
+func loaders(ctx context.Context) *Loaders {
+	return subgraph.Loaders[*Loaders](ctx)
 }
