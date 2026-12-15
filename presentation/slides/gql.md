@@ -326,6 +326,78 @@ Both results in one payload.
 
 ---
 
+## Anti Patterns
+
+<img src="https://i.imgflip.com/b86ctr.jpg" height="500" />
+
+---
+
+## gRESTql
+
+This is REST cosplaying as GraphQL
+
+```graphql
+type MoviesQuery {
+  getMovie(id: Sring!): Movie
+  getMovies(filter: MoviesFilter): [Movie!]!
+  getMovieActors(movieId: String!): [Actor!]!
+}
+
+type Movie {
+  id: String!
+  title: String!
+}
+
+type Actor {
+  id: String!
+  name: String!
+}
+```
+
+---
+
+## gRESTql Problems
+
+- getX: Queries are always "get", name them after the resource they return
+- getMovieActors: Must be called once per movie
+
+---
+
+## Now you're playing with power
+
+Do this instead
+
+```graphql
+type MoviesQuery {
+  movie(id: Sring!): Movie
+  movies(filter: MoviesFilter): [Movie!]!
+}
+
+type Movie {
+  id: String!
+  title: String!
+  actors: [Actor!]!
+
+  # Could be made paginated / searchable too
+  # actors(<pagination/filtering): [Actor!]!
+}
+
+type Actor {
+  id: String!
+  name: String!
+}
+```
+
+---
+
+## Benefits
+
+- `actors` can be queried for both `movie` and `movies`
+- Lazy loaded, no performance cost if not requested
+- One query gives you both movies and their actors.
+
+---
+
 ## Mutations: Changing Data
 
 Mutations follow the same pattern as queries — but **modify** data.
